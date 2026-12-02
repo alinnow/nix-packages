@@ -8,6 +8,11 @@
 - Homepage: https://github.com/scullionw/dirstat-rs
 - Description: Fastest(?) disk usage cli, similar to windirstat
 
+### kula
+- Version: 0.22.0
+- Homepage: https://github.com/c0m4r/kula
+- Description: Lightweight, self-contained Linux® server monitoring tool
+
 ### projectdo
 - Version: 1.0.0
 - Homepage: https://github.com/paldepind/projectdo
