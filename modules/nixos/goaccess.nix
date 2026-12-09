@@ -255,6 +255,8 @@ in
             description = "GoAccess Web Log Analyzer (${name})";
             wantedBy = if realTime then [ "multi-user.target" ] else [ ];
 
+            restartIfChanged = ! realTime;
+
             serviceConfig = {
               ExecStart = "${cfg.package}/bin/goaccess --no-parsing-spinner --config-file=${configFile}";
               ExecStartPre =
@@ -311,6 +313,7 @@ in
             wantedBy = [ "timers.target" ];
             timerConfig = {
               OnCalendar = instanceCfg.dates;
+              RandomizedDelaySec = lib.mkDefault "1h";
               Persistent = true;
             };
             unitConfig."X-OnlyManualStart" = true;
