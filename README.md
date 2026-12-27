@@ -17,8 +17,6 @@
 ### NixOS
 - bark
 
-- git-pr
-
 - goaccess
 
 - kula
