@@ -21,6 +21,8 @@
 
 - goaccess
 
+- kula
+
 - laminar
 
 ### Darwin
