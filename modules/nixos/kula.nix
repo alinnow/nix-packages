@@ -148,5 +148,7 @@ in
         MemoryMax = "1G";
       };
     };
+
+    environment.systemPackages = [ cfg.package ];
   };
 }
