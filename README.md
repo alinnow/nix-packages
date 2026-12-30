@@ -23,6 +23,8 @@
 
 - laminar
 
+- wrtagweb
+
 ### Darwin
 
 ### Home Manager

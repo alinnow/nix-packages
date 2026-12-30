@@ -5,4 +5,5 @@
   kula = ./kula.nix;
   laminar = ./laminar.nix;
   goaccess = ./goaccess.nix;
+  wrtagweb = ./wrtagweb.nix;
 }
